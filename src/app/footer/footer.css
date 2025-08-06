@@ -1,0 +1,13 @@
+.copy-right {
+  background: #1c1c1c;
+  padding: 10px;
+}
+
+.icons i {
+  width: 40px;
+  height: 40px;
+  border: 1px white solid;
+  border-radius: 50%;
+  font-size: large;
+  padding: 10px;
+}

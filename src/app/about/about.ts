@@ -4,7 +4,7 @@ import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-about',
-  imports: [RouterOutlet,Header],
+  imports: [Header],
   templateUrl: './about.html',
   styleUrl: './about.css'
 })

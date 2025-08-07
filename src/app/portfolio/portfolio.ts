@@ -4,7 +4,7 @@ import { Home } from "../home/home";
 
 @Component({
   selector: 'app-portfolio',
-  imports: [Header, Home],
+  imports: [Header],
   templateUrl: './portfolio.html',
   styleUrl: './portfolio.css'
 })
